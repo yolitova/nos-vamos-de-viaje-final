@@ -1,0 +1,1376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605151627533DNIZO</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260515162753QZSK91</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>¡NOS VAMOS DE VIAJE!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Yolanda Torres Vallejos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El REA “¡NOS VAMOS DE VIAJE!&quot; está diseñado para 5º de Educación Primaria, en este REA el alumnado tendrá la oportunidad de aprender a calcular distancias, capacidades, tiempo y dinero a través de varias tareas para planificar sus viajes.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778854861176</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mp7097b2-rk3vhz7jw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡NOS VAMOS DE VIAJE!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡NOS VAMOS DE VIAJE!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡NOS VAMOS DE VIAJE!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¡NOS VAMOS DE VIAJE!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097b2-rk3vhz7jw</odePageId>
+      <odeBlockId>block-1778003409162-tqjzzeo3f</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097b2-rk3vhz7jw</odePageId>
+          <odeBlockId>block-1778003409162-tqjzzeo3f</odeBlockId>
+          <odeIdeviceId>idevice-1778003409158-v7scddme4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Portada.png" width="1366" height="2180" alt="" />   </p>
+<p style="text-align: center;"><span style="font-size: 18pt;"><strong><span style="color: #3598db;">Queridos alumnos, ¡vamos a preparar las maletas para empezar nuestro viaje por el mundo!</span></strong></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778003409158-v7scddme4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Portada.png\" width=\"1366\" height=\"2180\" alt=\"\" />   </p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"><strong><span style=\"color: #3598db;\">Queridos alumnos, ¡vamos a preparar las maletas para empezar nuestro viaje por el mundo!</span></strong></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097b6-jcztw1ym4</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>El proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097b6-jcztw1ym4</odePageId>
+      <odeBlockId>block-1778004157057-4malclfst</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097b6-jcztw1ym4</odePageId>
+          <odeBlockId>block-1778004157057-4malclfst</odeBlockId>
+          <odeIdeviceId>idevice-1778004157053-s20hldabt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><strong><span style="color: #3598db;">Este es ¡NUESTRO NUEVO PROYECTO!</span></strong></h1>
+<p style="text-align: justify;"><span style="font-size: 14pt;"><strong><span style="color: #3598db;">"¡Nos vamos de viaje!" </span></strong><span style="color: #3598db;"><span style="color: #000000;">surge para trabajar el sistema monetario, el sistema métrico y el sexagesimal en nuestro grupo de 5º de primaria a través de distintas actividades interactivas que les ayudarán a </span></span><strong><span style="color: #3598db;">explorar, comprender y afianzar</span></strong><span style="color: #3598db;"><span style="color: #000000;"> los saberes básicos de la situación de aprendizaje.</span></span></span></p>
+<p style="text-align: justify;"><span style="color: #3598db;"><span style="color: #000000;"><img src="{{context_path}}/content/resources/imagen proyecto.jpg" width="1366" height="1366" alt="" /></span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778004157053-s20hldabt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><strong><span style=\"color: #3598db;\">Este es ¡NUESTRO NUEVO PROYECTO!</span></strong></h1>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt;\"><strong><span style=\"color: #3598db;\">\"¡Nos vamos de viaje!\" </span></strong><span style=\"color: #3598db;\"><span style=\"color: #000000;\">surge para trabajar el sistema monetario, el sistema métrico y el sexagesimal en nuestro grupo de 5º de primaria a través de distintas actividades interactivas que les ayudarán a </span></span><strong><span style=\"color: #3598db;\">explorar, comprender y afianzar</span></strong><span style=\"color: #3598db;\"><span style=\"color: #000000;\"> los saberes básicos de la situación de aprendizaje.</span></span></span></p>\n<p style=\"text-align: justify;\"><span style=\"color: #3598db;\"><span style=\"color: #000000;\"><img src=\"{{context_path}}/content/resources/imagen proyecto.jpg\" width=\"1366\" height=\"1366\" alt=\"\" /></span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp7097b6-jcztw1ym4</odePageId>
+      <odeBlockId>block-1778006672056-5m1wrpunb</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097b6-jcztw1ym4</odePageId>
+          <odeBlockId>block-1778006672056-5m1wrpunb</odeBlockId>
+          <odeIdeviceId>idevice-1778006672050-8wrhrw8pg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2 style="text-align: center;"><span style="color: #3598db;">Aquí tenéis más información sobre el proyecto</span></h2>
+<p><span style="color: #3598db;"></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006672050-8wrhrw8pg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2 style=\"text-align: center;\"><span style=\"color: #3598db;\">Aquí tenéis más información sobre el proyecto</span></h2>\n<p><span style=\"color: #3598db;\"></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp7097b6-jcztw1ym4</odePageId>
+      <odeBlockId>block-1778008389977-j65bv3awp</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097b6-jcztw1ym4</odePageId>
+          <odeBlockId>block-1778008389977-j65bv3awp</odeBlockId>
+          <odeIdeviceId>idevice-1778008389975-1w9tx2j17</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="{{context_path}}/content/resources/2.1. Comenzamos nuestro proyecto.pdf" title="2.1. Comenzamos nuestro proyecto.pdf">{{context_path}}/content/resources/2.1. Comenzamos nuestro proyecto.pdf</a></p>
+<p><br /></p>
+<p><iframe width="100%" height="700px" src="{{context_path}}/content/resources/2.1. Comenzamos nuestro proyecto.pdf"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778008389975-1w9tx2j17","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"{{context_path}}/content/resources/2.1. Comenzamos nuestro proyecto.pdf\" title=\"2.1. Comenzamos nuestro proyecto.pdf\">{{context_path}}/content/resources/2.1. Comenzamos nuestro proyecto.pdf</a></p>\n<p><br /></p>\n<p><iframe width=\"100%\" height=\"700px\" src=\"{{context_path}}/content/resources/2.1. Comenzamos nuestro proyecto.pdf\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097b9-hhl2bte8q</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097b9-hhl2bte8q</odePageId>
+      <odeBlockId>block-1778009744809-k9eh1nazm</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097b9-hhl2bte8q</odePageId>
+          <odeBlockId>block-1778009744809-k9eh1nazm</odeBlockId>
+          <odeIdeviceId>idevice-1778009744807-qytta9nms</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 95.9361%; height: 63px; background-color: #236fa1; border-color: #236fa1; border-style: double;">
+<tbody>
+<tr style="height: 63px;">
+<td style="width: 100%; height: 63px;">
+<p><span style="color: #000000; font-size: 18pt; font-family: 'comic sans ms', sans-serif;"><strong>Actividades interactivas (Padlet)</strong></span><span style="color: #236fa1; background-color: #ecf0f1; font-family: 'arial black', sans-serif;"></span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Aquí tenéis las actividades interactivas que realizaremos en las sesiones de esta situación de aprendizaje.</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Están incluidas en la plataforma Padlet que ya conocemos bastante bien.</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">¡Son muy divertidas! </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"><strong><span style="color: #236fa1;">PULSA EN LOS SIGUIENTES ENLACES:</span></strong></span></p>
+<p style="text-align: center;"><strong><br /></strong></p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/vm071rwdlcd0nd9k" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009744807-qytta9nms","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 95.9361%; height: 63px; background-color: #236fa1; border-color: #236fa1; border-style: double;\">\n<tbody>\n<tr style=\"height: 63px;\">\n<td style=\"width: 100%; height: 63px;\">\n<p><span style=\"color: #000000; font-size: 18pt; font-family: 'comic sans ms', sans-serif;\"><strong>Actividades interactivas (Padlet)</strong></span><span style=\"color: #236fa1; background-color: #ecf0f1; font-family: 'arial black', sans-serif;\"></span></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Aquí tenéis las actividades interactivas que realizaremos en las sesiones de esta situación de aprendizaje.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Están incluidas en la plataforma Padlet que ya conocemos bastante bien.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">¡Son muy divertidas! </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"><strong><span style=\"color: #236fa1;\">PULSA EN LOS SIGUIENTES ENLACES:</span></strong></span></p>\n<p style=\"text-align: center;\"><strong><br /></strong></p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/vm071rwdlcd0nd9k\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp7097b9-hhl2bte8q</odePageId>
+      <odeBlockId>block-1778348467322-y63zw9wrt</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097b9-hhl2bte8q</odePageId>
+          <odeBlockId>block-1778348467322-y63zw9wrt</odeBlockId>
+          <odeIdeviceId>idevice-1778348467320-zudlbqz3v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" height="94" style="width: 98.9614%; height: 57px; background-color: #236fa1; border-color: #236fa1; border-style: solid;">
+<tbody>
+<tr style="height: 57px;">
+<td style="width: 100%; height: 57px;">
+<h2><span style="font-size: 14pt; font-family: 'comic sans ms', sans-serif;"><strong><span style="background-color: #236fa1; color: #000000;">Actividades Interactivas (Symbaloo)</span></strong></span><span style="font-size: 14pt; font-family: 'comic sans ms', sans-serif;"><strong><span style="background-color: #236fa1; color: #000000;"></span></strong></span></h2>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Esta es otra plataforma diferente llamada "Symbaloo" en la que también podéis acceder a las actividades interactivas.</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Puedes usar la plataforma que más te guste.</span></p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla Symbaloo.png" width="1018" height="617" alt="" /></p>
+<p style="text-align: center;"><span style="color: #3598db; font-size: 18pt;"><strong>PULSA EL ENLACE SIGUIENTE:</strong></span></p>
+<p><a href="https://www.symbaloo.com/mix/herramientas-digitales-6ias" target="_blank" rel="noopener"> Abrir herramientas digitales interactivas </a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778348467320-zudlbqz3v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" height=\"94\" style=\"width: 98.9614%; height: 57px; background-color: #236fa1; border-color: #236fa1; border-style: solid;\">\n<tbody>\n<tr style=\"height: 57px;\">\n<td style=\"width: 100%; height: 57px;\">\n<h2><span style=\"font-size: 14pt; font-family: 'comic sans ms', sans-serif;\"><strong><span style=\"background-color: #236fa1; color: #000000;\">Actividades Interactivas (Symbaloo)</span></strong></span><span style=\"font-size: 14pt; font-family: 'comic sans ms', sans-serif;\"><strong><span style=\"background-color: #236fa1; color: #000000;\"></span></strong></span></h2>\n</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Esta es otra plataforma diferente llamada \"Symbaloo\" en la que también podéis acceder a las actividades interactivas.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Puedes usar la plataforma que más te guste.</span></p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla Symbaloo.png\" width=\"1018\" height=\"617\" alt=\"\" /></p>\n<p style=\"text-align: center;\"><span style=\"color: #3598db; font-size: 18pt;\"><strong>PULSA EL ENLACE SIGUIENTE:</strong></span></p>\n<p><a href=\"https://www.symbaloo.com/mix/herramientas-digitales-6ias\" target=\"_blank\" rel=\"noopener\"> Abrir herramientas digitales interactivas </a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097ba-30rorj9b9</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097ba-30rorj9b9</odePageId>
+      <odeBlockId>block-1778350520474-6rc456txd</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097ba-30rorj9b9</odePageId>
+          <odeBlockId>block-1778350520474-6rc456txd</odeBlockId>
+          <odeIdeviceId>idevice-1778350520469-k7sm1p84n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 18pt;">Pulsa la siguiente imagen para acceder a la <strong><span style="color: #3598db;">Guía Didáctica</span></strong></span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">en la que se relaciona cada actividad con su criterio de evaluación correspondiente:</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Así sabrás qué está evaluando tu seño en cada actividad. Pregunta si tienes dudas o</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">te gustaría saber más sobre los criterios de evaluación y cómo influyen en tu nota final.</span></p>
+<p style="text-align: center;"><a href="{{context_path}}/content/resources/6.1. Asociamos-tareas.pdf" target="_blank" rel="noopener"> <img src="{{context_path}}/content/resources/guia.jpg" alt="Guía didáctica" width="370" height="296" /> </a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778350520469-k7sm1p84n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Pulsa la siguiente imagen para acceder a la <strong><span style=\"color: #3598db;\">Guía Didáctica</span></strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">en la que se relaciona cada actividad con su criterio de evaluación correspondiente:</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Así sabrás qué está evaluando tu seño en cada actividad. Pregunta si tienes dudas o</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">te gustaría saber más sobre los criterios de evaluación y cómo influyen en tu nota final.</span></p>\n<p style=\"text-align: center;\"><a href=\"{{context_path}}/content/resources/6.1. Asociamos-tareas.pdf\" target=\"_blank\" rel=\"noopener\"> <img src=\"{{context_path}}/content/resources/guia.jpg\" alt=\"Guía didáctica\" width=\"370\" height=\"296\" /> </a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097bb-e6084he7g</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Línea del tiempo</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea del tiempo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea del tiempo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097bb-e6084he7g</odePageId>
+      <odeBlockId>block-1778595562813-fnlo6obpe</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097bb-e6084he7g</odePageId>
+          <odeBlockId>block-1778595562813-fnlo6obpe</odeBlockId>
+          <odeIdeviceId>idevice-1778595562809-vyfxiksn0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 18pt;"><span style="color: #3598db;"><strong>¡No podemos hacer todas las actividades a la vez!</strong></span> </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"> Las iremos secuenciando progresivamente conforme vayáis trabajando los saberes básicos. Así es como se construye el aprendizaje significativo (puedes preguntar a la seño si quieres más información)</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"> </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">A continuación se muestra el orden en el que se presentarán las distintas actividades:</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"><img src="{{context_path}}/content/resources/_7.1. Línea temporal.png" width="800" height="2000" alt="" /></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778595562809-vyfxiksn0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"><span style=\"color: #3598db;\"><strong>¡No podemos hacer todas las actividades a la vez!</strong></span> </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"> Las iremos secuenciando progresivamente conforme vayáis trabajando los saberes básicos. Así es como se construye el aprendizaje significativo (puedes preguntar a la seño si quieres más información)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"> </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">A continuación se muestra el orden en el que se presentarán las distintas actividades:</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"><img src=\"{{context_path}}/content/resources/_7.1. Línea temporal.png\" width=\"800\" height=\"2000\" alt=\"\" /></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097bb-tdck98hbw</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097bb-tdck98hbw</odePageId>
+      <odeBlockId>block-1778608318185-lyjt24d68</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097bb-tdck98hbw</odePageId>
+          <odeBlockId>block-1778608318185-lyjt24d68</odeBlockId>
+          <odeIdeviceId>idevice-1778608318183-ukeadppeg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 14pt;">La utilización de las nuevas tecnologías será de especial importancia para la realización de esta situación de aprendizaje, ya que, realizaremos visionados de vídeos de cómo organizar viajes, buscaremos páginas de vuelos, lugares de interés, etc...</span></p>
+<p><span style="font-size: 14pt;"><span style="color: #3598db;"><strong>1.</strong></span> Se realizará con el grupo-clase una presentación del tema utilizando una <strong><span style="color: #3598db;">infografía</span></strong> sobre lo que ellos tendrán que hacer. Las herramientas que utilizaré serán <strong><span style="color: #3598db;">Youtube</span></strong> para la visualización de vídeos y la pizarra digital.</span></p>
+<p><span style="font-size: 14pt;"><strong><span style="color: #3598db;">2. </span></strong>Para la búsqueda de información sobre los lugares a los que van a viajar. Se realizará en grupos de 5 alumnos y utilizaremos los ordenadores del colegio. Los buscadores empleados serán<strong><span style="color: #3598db;"> chrome y firefox.</span></strong></span></p>
+<p><span style="font-size: 14pt;"><span style="color: #3598db;"><strong>3. </strong></span>Medimos distancias. Calculamos las distancias que tienen que recorrer. Se realizará de forma individual completando fichas interactivas de <strong><span style="color: #3598db;">liveworksheets.</span></strong></span></p>
+<p><span style="font-size: 14pt;"><span style="color: #3598db;"><strong>4. </strong></span>Reservamos el hotel deseado. Búsqueda de información y comparación de precios. Se realizará en grupos de 5 alumnos donde crearán una tabla comparativa de precios utilizando<strong><span style="color: #3598db;"> Piktochart.</span></strong></span></p>
+<p><span style="font-size: 14pt;"><span style="color: #3598db;"><strong>5.</strong></span> Comprobamos y reforzamos lo aprendido a través de la realización de un<span style="color: #3598db;"><strong> kahoot</strong></span> para evaluar los contenidos aprendidos de forma grupal y fichas interactivas <span style="color: #3598db;"><strong>liveworksheets</strong></span> de forma individual.</span></p>
+<p><span style="font-size: 14pt;"><span style="color: #3598db;"><strong>6. </strong></span>Crearemos nuestro <span style="color: #3598db;"><strong>producto final.</strong></span> <strong>Una infografía con toda la información.</strong> Los agrupamientos serán grupos de 5 alumnos y la herramienta a utilizar será <strong><span style="color: #3598db;">Canva o Genially.</span></strong></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778608318183-ukeadppeg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 14pt;\">La utilización de las nuevas tecnologías será de especial importancia para la realización de esta situación de aprendizaje, ya que, realizaremos visionados de vídeos de cómo organizar viajes, buscaremos páginas de vuelos, lugares de interés, etc...</span></p>\n<p><span style=\"font-size: 14pt;\"><span style=\"color: #3598db;\"><strong>1.</strong></span> Se realizará con el grupo-clase una presentación del tema utilizando una <strong><span style=\"color: #3598db;\">infografía</span></strong> sobre lo que ellos tendrán que hacer. Las herramientas que utilizaré serán <strong><span style=\"color: #3598db;\">Youtube</span></strong> para la visualización de vídeos y la pizarra digital.</span></p>\n<p><span style=\"font-size: 14pt;\"><strong><span style=\"color: #3598db;\">2. </span></strong>Para la búsqueda de información sobre los lugares a los que van a viajar. Se realizará en grupos de 5 alumnos y utilizaremos los ordenadores del colegio. Los buscadores empleados serán<strong><span style=\"color: #3598db;\"> chrome y firefox.</span></strong></span></p>\n<p><span style=\"font-size: 14pt;\"><span style=\"color: #3598db;\"><strong>3. </strong></span>Medimos distancias. Calculamos las distancias que tienen que recorrer. Se realizará de forma individual completando fichas interactivas de <strong><span style=\"color: #3598db;\">liveworksheets.</span></strong></span></p>\n<p><span style=\"font-size: 14pt;\"><span style=\"color: #3598db;\"><strong>4. </strong></span>Reservamos el hotel deseado. Búsqueda de información y comparación de precios. Se realizará en grupos de 5 alumnos donde crearán una tabla comparativa de precios utilizando<strong><span style=\"color: #3598db;\"> Piktochart.</span></strong></span></p>\n<p><span style=\"font-size: 14pt;\"><span style=\"color: #3598db;\"><strong>5.</strong></span> Comprobamos y reforzamos lo aprendido a través de la realización de un<span style=\"color: #3598db;\"><strong> kahoot</strong></span> para evaluar los contenidos aprendidos de forma grupal y fichas interactivas <span style=\"color: #3598db;\"><strong>liveworksheets</strong></span> de forma individual.</span></p>\n<p><span style=\"font-size: 14pt;\"><span style=\"color: #3598db;\"><strong>6. </strong></span>Crearemos nuestro <span style=\"color: #3598db;\"><strong>producto final.</strong></span> <strong>Una infografía con toda la información.</strong> Los agrupamientos serán grupos de 5 alumnos y la herramienta a utilizar será <strong><span style=\"color: #3598db;\">Canva o Genially.</span></strong></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097bc-2yud2hfsv</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Evaluación (rúbrica)</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación (rúbrica)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación (rúbrica)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097bc-2yud2hfsv</odePageId>
+      <odeBlockId>block-1778597618674-bgwhomry5</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097bc-2yud2hfsv</odePageId>
+          <odeBlockId>block-1778597618674-bgwhomry5</odeBlockId>
+          <odeIdeviceId>idevice-1778597618671-9wvsrmi5t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="color: #3598db; font-size: 18pt;"><span style="color: #000000;">Y... </span><strong>¿Qué tendrá en cuenta mi seño a la hora de ponerme una nota?</strong></span></p>
+<p style="text-align: center;"><span style="color: #000000; font-size: 18pt;">Valorará las siguientes cosas según las hayáis conseguido,  aún no o estéis en el proceso de hacerlo. </span></p>
+<p style="text-align: center;"><span style="color: #3598db; font-size: 18pt;"><span style="color: #000000;">A continuación se presenta la</span><strong> Rúbrica </strong><span style="color: #000000;">con la que se evaluará la consecución de los objetivos planteados en esta situación de aprendizaje:</span></span></p>
+<p style="text-align: center;"><span style="color: #3598db; font-size: 18pt;"><span style="color: #000000;"><img src="{{context_path}}/content/resources/Evaluacion-rubrica.png" width="1366" height="966" alt="" /></span></span></p>
+<p><span style="font-size: 18pt;"><strong><span style="color: #3598db;">1. ¿Cómo voy a obtener los datos?</span></strong></span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt;">Mediante observación directa, durante la exposición de los proyectos. Realizaré anotaciones detalladas sobre el desempeño de cada alumno según los criterios reflejados en la rúbrica.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt;">También, mediante la entrega de las actividades y tareas, donde analizaré online los trabajos realizados por mi alumnado, tomando como guía los criterios de mi rúbrica.</span></p>
+<p style="text-align: justify;"><span style="color: #3598db; font-size: 18pt;"><strong>2. Tratamiento de variables:</strong></span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt;">Consideraré las variaciones que pueda presentar el entorno de trabajo como ventajas o inconvenientes a la hora de interpretar los resultados.</span></p>
+<p style="text-align: justify;"><span style="font-size: 14pt;">Realizaré una retroalimentación de las fichas interactivas y trabajos realizados online con el fin de que todo el alumnado tenga las mismas posibilidades y pueda mejorar su trabajo.</span></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778597618671-9wvsrmi5t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"color: #3598db; font-size: 18pt;\"><span style=\"color: #000000;\">Y... </span><strong>¿Qué tendrá en cuenta mi seño a la hora de ponerme una nota?</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"color: #000000; font-size: 18pt;\">Valorará las siguientes cosas según las hayáis conseguido,  aún no o estéis en el proceso de hacerlo. </span></p>\n<p style=\"text-align: center;\"><span style=\"color: #3598db; font-size: 18pt;\"><span style=\"color: #000000;\">A continuación se presenta la</span><strong> Rúbrica </strong><span style=\"color: #000000;\">con la que se evaluará la consecución de los objetivos planteados en esta situación de aprendizaje:</span></span></p>\n<p style=\"text-align: center;\"><span style=\"color: #3598db; font-size: 18pt;\"><span style=\"color: #000000;\"><img src=\"{{context_path}}/content/resources/Evaluacion-rubrica.png\" width=\"1366\" height=\"966\" alt=\"\" /></span></span></p>\n<p><span style=\"font-size: 18pt;\"><strong><span style=\"color: #3598db;\">1. ¿Cómo voy a obtener los datos?</span></strong></span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt;\">Mediante observación directa, durante la exposición de los proyectos. Realizaré anotaciones detalladas sobre el desempeño de cada alumno según los criterios reflejados en la rúbrica.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt;\">También, mediante la entrega de las actividades y tareas, donde analizaré online los trabajos realizados por mi alumnado, tomando como guía los criterios de mi rúbrica.</span></p>\n<p style=\"text-align: justify;\"><span style=\"color: #3598db; font-size: 18pt;\"><strong>2. Tratamiento de variables:</strong></span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt;\">Consideraré las variaciones que pueda presentar el entorno de trabajo como ventajas o inconvenientes a la hora de interpretar los resultados.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 14pt;\">Realizaré una retroalimentación de las fichas interactivas y trabajos realizados online con el fin de que todo el alumnado tenga las mismas posibilidades y pueda mejorar su trabajo.</span></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097bc-8pajcsu0m</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Evaluación (Diana)</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación (Diana)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación (Diana)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097bc-8pajcsu0m</odePageId>
+      <odeBlockId>block-1778602925517-co2afcmo4</odeBlockId>
+      <blockName>Diana de autoevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097bc-8pajcsu0m</odePageId>
+          <odeBlockId>block-1778602925517-co2afcmo4</odeBlockId>
+          <odeIdeviceId>idevice-1778602925515-phcpnn4pq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 18pt;">No solo valorará el trabajo la seño....</span></p>
+<p style="text-align: center;"><strong><span style="font-size: 18pt; color: #3598db;">¡Tú también podrás hacerlo!</span></strong></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">A continuación se presenta <strong><span style="color: #3598db;">la diana de autoevaluación</span></strong>, que ya hemos usado otras veces.</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">La rellenaréis a la mitad y final de la situación de aprendizaje:</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"><img src="{{context_path}}/content/resources/DIANA DE EVALUACIÓN.png" width="1366" height="966" alt="" /></span></p>
+<p><span style="color: #3598db;"><strong><span style="font-size: 18pt;">1. ¿Cómo voy a obtener los datos?</span></strong></span></p>
+<p><span style="font-size: 18pt;">Mediante un registro continuo donde se anotarán los desafíos a los que se enfrenta el alumnado y la capacidad para resolver problemas.</span></p>
+<p><span style="font-size: 18pt;">Observaré en tiempo real la participación del alumnado en la realización de las tareas y la participación e implicación en el grupo.</span></p>
+<p><span style="color: #3598db;"><strong><span style="font-size: 18pt;">2. Tratamiento de variables:</span></strong></span></p>
+<p><span style="font-size: 18pt;">Adaptaré estrategias de enseñanza reconociendo y abordando variables que puedan surgir.</span></p>
+<p><span style="font-size: 18pt;">Realizaré conversaciones individualizadas con mi alumnado para comprobar que no hay ninguna variable que afecte a su rendimiento y este sea el adecuado.</span></p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778602925515-phcpnn4pq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">No solo valorará el trabajo la seño....</span></p>\n<p style=\"text-align: center;\"><strong><span style=\"font-size: 18pt; color: #3598db;\">¡Tú también podrás hacerlo!</span></strong></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">A continuación se presenta <strong><span style=\"color: #3598db;\">la diana de autoevaluación</span></strong>, que ya hemos usado otras veces.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">La rellenaréis a la mitad y final de la situación de aprendizaje:</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"><img src=\"{{context_path}}/content/resources/DIANA DE EVALUACIÓN.png\" width=\"1366\" height=\"966\" alt=\"\" /></span></p>\n<p><span style=\"color: #3598db;\"><strong><span style=\"font-size: 18pt;\">1. ¿Cómo voy a obtener los datos?</span></strong></span></p>\n<p><span style=\"font-size: 18pt;\">Mediante un registro continuo donde se anotarán los desafíos a los que se enfrenta el alumnado y la capacidad para resolver problemas.</span></p>\n<p><span style=\"font-size: 18pt;\">Observaré en tiempo real la participación del alumnado en la realización de las tareas y la participación e implicación en el grupo.</span></p>\n<p><span style=\"color: #3598db;\"><strong><span style=\"font-size: 18pt;\">2. Tratamiento de variables:</span></strong></span></p>\n<p><span style=\"font-size: 18pt;\">Adaptaré estrategias de enseñanza reconociendo y abordando variables que puedan surgir.</span></p>\n<p><span style=\"font-size: 18pt;\">Realizaré conversaciones individualizadas con mi alumnado para comprobar que no hay ninguna variable que afecte a su rendimiento y este sea el adecuado.</span></p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097bd-hxvebxtci</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Licencias</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097bd-hxvebxtci</odePageId>
+      <odeBlockId>block-1778605454100-58mlktlhq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097bd-hxvebxtci</odePageId>
+          <odeBlockId>block-1778605454100-58mlktlhq</odeBlockId>
+          <odeIdeviceId>idevice-1778605454098-nbno4fs3t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 18pt;">Estamos trabajando con muchos recursos tecnológicos y debes recordar las actividades que hicimos en el primer trimestre sobre<strong><span style="color: #3598db;"> licencias y seguridad.</span></strong></span></p>
+<p><span style="font-size: 18pt;">Lo volveremos a trabajar y la seño explicará uno a uno los siguientes términos:</span></p>
+<p style="text-align: center;"><span style="color: #3598db;"><strong><span style="font-size: 18pt;">¡Verás que es muy sencillo!</span></strong></span></p>
+<p> </p>
+<p>                         <iframe width="100%" height="700px" src="{{context_path}}/content/resources/2.3. Infografía licencias y seguridad.pdf"></iframe></p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778605454098-nbno4fs3t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 18pt;\">Estamos trabajando con muchos recursos tecnológicos y debes recordar las actividades que hicimos en el primer trimestre sobre<strong><span style=\"color: #3598db;\"> licencias y seguridad.</span></strong></span></p>\n<p><span style=\"font-size: 18pt;\">Lo volveremos a trabajar y la seño explicará uno a uno los siguientes términos:</span></p>\n<p style=\"text-align: center;\"><span style=\"color: #3598db;\"><strong><span style=\"font-size: 18pt;\">¡Verás que es muy sencillo!</span></strong></span></p>\n<p> </p>\n<p>                         <iframe width=\"100%\" height=\"700px\" src=\"{{context_path}}/content/resources/2.3. Infografía licencias y seguridad.pdf\"></iframe></p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp7097be-7on5e5qry</odePageId>
+  <odeParentPageId>page-mp7097b2-rk3vhz7jw</odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp7097be-7on5e5qry</odePageId>
+      <odeBlockId>block-1778606114082-9p5xm6jf7</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097be-7on5e5qry</odePageId>
+          <odeBlockId>block-1778606114082-9p5xm6jf7</odeBlockId>
+          <odeIdeviceId>idevice-1778606114081-iqydh9zme</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 18pt;">Aquí se explica la <strong><span style="color: #3598db;">procedencia y licencias</span></strong> de cada recurso utilizado.</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Es muy importante referirlos en un apartado de nuestro proyecto y sólo usar los recursos que estén creados para ello.</span></p>
+<p><span style="font-size: 18pt;"> <img src="{{context_path}}/content/resources/iconoREA.png" width="300" height="300" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></span></p>
+<p style="text-align: center;"><strong><span style="color: #000000;"><span style="font-size: 18pt;"> </span><span style="font-size: 18pt;">Autora: Yolanda Torres Vallejos</span></span></strong></p>
+<p style="text-align: center;"><strong><span style="font-size: 18pt; color: #000000;"></span></strong></p>
+<p style="text-align: center;"><strong><span style="font-size: 18pt; color: #000000;">Este REA se ha publicado bajo Licencia Creative Commons Reconocimiento No comercial Compartir igual 4.0</span></strong></p>
+<p></p>
+<p><span style="font-size: 18pt;">Para la edición de este proyecto se han usado distintas plataformas y se han creado enlaces a recursos tecnológicos que a continuación se detalla:</span></p>
+<p><span style="font-size: 18pt;"> <img src="{{context_path}}/content/resources/youutube.png" width="225" height="225" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></span></p>
+<p></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">YouTube Videos creados por Alexander Gómez @MatematicasprofeAlex 2021 (Creative Commons)</span><span style="font-size: 18pt;"> </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"> <img src="{{context_path}}/content/resources/canva.png" width="300" height="168" alt="" /></span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Canva (Plataforma usada para crear distintas infografías. Licencia no exclusiva)</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"> </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"> <img src="{{context_path}}/content/resources/padlet2.png" width="405" height="124" alt="" /></span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Padlet (Plataforma utilizada para organizar el contenido. Licencia no exclusiva)</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"></span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"> <img src="{{context_path}}/content/resources/symbaloo2.png" width="225" height="225" alt="" /></span><span style="font-size: 18pt;"> </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Symbaloo (Plataforma utilizada para organizar el contenido. Creative Commons)</span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"> </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;"><img src="{{context_path}}/content/resources/kahoot.jpg" width="300" height="168" alt="" /> </span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Kahoot (Juego de medidas de longitud. No descargable ni modificable. Creado por Javier555 Creative Commons)</span></p>
+<p style="text-align: center;"><br /><span style="font-size: 18pt;"> <img src="{{context_path}}/content/resources/genially.jpg" width="300" height="168" alt="" /></span></p>
+<p style="text-align: center;"><span style="font-size: 18pt;">Genially (Juego de unidades de medida. No descargable ni modificable. Creado por JC el 9 de abril de 2020 Creative Commons)</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778606114081-iqydh9zme","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Aquí se explica la <strong><span style=\"color: #3598db;\">procedencia y licencias</span></strong> de cada recurso utilizado.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Es muy importante referirlos en un apartado de nuestro proyecto y sólo usar los recursos que estén creados para ello.</span></p>\n<p><span style=\"font-size: 18pt;\"> <img src=\"{{context_path}}/content/resources/iconoREA.png\" width=\"300\" height=\"300\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></span></p>\n<p style=\"text-align: center;\"><strong><span style=\"color: #000000;\"><span style=\"font-size: 18pt;\"> </span><span style=\"font-size: 18pt;\">Autora: Yolanda Torres Vallejos</span></span></strong></p>\n<p style=\"text-align: center;\"><strong><span style=\"font-size: 18pt; color: #000000;\"></span></strong></p>\n<p style=\"text-align: center;\"><strong><span style=\"font-size: 18pt; color: #000000;\">Este REA se ha publicado bajo Licencia Creative Commons Reconocimiento No comercial Compartir igual 4.0</span></strong></p>\n<p></p>\n<p><span style=\"font-size: 18pt;\">Para la edición de este proyecto se han usado distintas plataformas y se han creado enlaces a recursos tecnológicos que a continuación se detalla:</span></p>\n<p><span style=\"font-size: 18pt;\"> <img src=\"{{context_path}}/content/resources/youutube.png\" width=\"225\" height=\"225\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">YouTube Videos creados por Alexander Gómez @MatematicasprofeAlex 2021 (Creative Commons)</span><span style=\"font-size: 18pt;\"> </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"> <img src=\"{{context_path}}/content/resources/canva.png\" width=\"300\" height=\"168\" alt=\"\" /></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Canva (Plataforma usada para crear distintas infografías. Licencia no exclusiva)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"> </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"> <img src=\"{{context_path}}/content/resources/padlet2.png\" width=\"405\" height=\"124\" alt=\"\" /></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Padlet (Plataforma utilizada para organizar el contenido. Licencia no exclusiva)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"> <img src=\"{{context_path}}/content/resources/symbaloo2.png\" width=\"225\" height=\"225\" alt=\"\" /></span><span style=\"font-size: 18pt;\"> </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Symbaloo (Plataforma utilizada para organizar el contenido. Creative Commons)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"> </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\"><img src=\"{{context_path}}/content/resources/kahoot.jpg\" width=\"300\" height=\"168\" alt=\"\" /> </span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Kahoot (Juego de medidas de longitud. No descargable ni modificable. Creado por Javier555 Creative Commons)</span></p>\n<p style=\"text-align: center;\"><br /><span style=\"font-size: 18pt;\"> <img src=\"{{context_path}}/content/resources/genially.jpg\" width=\"300\" height=\"168\" alt=\"\" /></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 18pt;\">Genially (Juego de unidades de medida. No descargable ni modificable. Creado por JC el 9 de abril de 2020 Creative Commons)</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp7097be-7on5e5qry</odePageId>
+      <odeBlockId>block-1778606964660-ghebb1god</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp7097be-7on5e5qry</odePageId>
+          <odeBlockId>block-1778606964660-ghebb1god</odeBlockId>
+          <odeIdeviceId>idevice-1778606964657-2gd6vdm31</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">¡NOS VAMOS DE VIAJE!</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">El REA “¡NOS VAMOS DE VIAJE!" está diseñado para 5º de Educación Primaria, en este REA el alumnado tendrá la oportunidad de aprender a calcular distancias, capacidades, tiempo y dinero a través de varias tareas para planificar sus viajes.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Yolanda Torres Vallejos</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
